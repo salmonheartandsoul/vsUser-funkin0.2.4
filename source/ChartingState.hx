@@ -84,7 +84,9 @@ class ChartingState extends MusicBeatState
 
 		curRenderedNotes = new FlxTypedGroup<Note>();
 		curRenderedSustains = new FlxTypedGroup<FlxSprite>();
-
+        // i dont know ehat the fuck im doing
+	    // i think i fixed this 
+		// fuck you null object reference
 		if (PlayState.SONG != null)
 			_song = PlayState.SONG;
 		else
@@ -105,7 +107,7 @@ class ChartingState extends MusicBeatState
 
 		tempBpm = _song.bpm;
 
-		addSection();
+		addSection(); //was hardcoded b4
 
 		updateGrid();
 
